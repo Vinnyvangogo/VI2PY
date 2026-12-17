@@ -22,7 +22,7 @@ python converted/myvi.py                      # add --run to start immediately
 
 ### Converter window
 
-![Converter window](docs/converter_window.png)
+![Converter window]
 <img width="900" height="520" alt="converter_window" src="https://github.com/user-attachments/assets/08d6d16d-42e3-4a2c-958e-7352d2e664da" />
 
 
