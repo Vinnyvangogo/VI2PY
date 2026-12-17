@@ -23,6 +23,8 @@ python converted/myvi.py                      # add --run to start immediately
 ### Converter window
 
 ![Converter window](docs/converter_window.png)
+<img width="900" height="520" alt="converter_window" src="https://github.com/user-attachments/assets/08d6d16d-42e3-4a2c-958e-7352d2e664da" />
+
 
 Run `python -m vi2py` with no arguments, or double-click `vi2py_gui.pyw`, to open the converter window:
 
